@@ -1,0 +1,9 @@
+{
+    "python.analysis.extraPaths": [
+        "./Juego-Matrices/matrices_",
+        "./Juego-Matrices/matrices_",
+        "./Juego-Matrices/matrices_",
+        "./Juego-Matrices/matrices_",
+        "./Juego-Matrices/matrices_"
+    ]
+}
